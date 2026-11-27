@@ -1,4 +1,4 @@
-# Apple Financial Model & Valuation
+# Three-Statement & DCF Model
 
 I built this as a self-directed portfolio project to practice integrated financial modeling and valuation. Both workbooks are **simulations based on historical financial statement data**. They use Apple's reported FY2021–FY2022 figures and an FY2022 modeling baseline. The FY2023–FY2027 figures are outputs from illustrative assumptions.
 
